@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+*.sqlite3
+
+# Environnements
+.env
+.env.*
+
+# Docker
+*.log
+*.pid
+docker-compose.override.yml
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store

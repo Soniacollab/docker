@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <title>Ludothèque</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script src="js/app.js" defer></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <h1>Ludothèque</h1>
+  <div class="muted">UI (port 8080) → API (port 8000) → PostgreSQL</div>
+
+  <form id="form">
+    <input id="name" placeholder="Nom du jeu" required />
+    <input id="age" type="number" min="2" max="99" placeholder="Âge" required />
+    <input id="players" placeholder="Joueurs (ex: 2-4)" required />
+    <input id="duration" type="number" min="5" max="600" placeholder="Durée (min)" required />
+    <input id="image" type="url" placeholder="URL image (optionnel)" />
+    <button type="submit">Ajouter</button>
+    <textarea id="description" placeholder="Description du jeu" required></textarea>
+  </form>
+
+  <div id="list" class="grid"></div>
+  <div id="empty" class="empty" style="display:none;">Aucun jeu enregistré.</div>
+
+  
+</body>
+</html>
