@@ -1,6 +1,7 @@
-const API_URL = "http://localhost:8000"; // API FastAPI exposée sur la machine
+// API FastAPI exposée sur la machine hôte
+const API_URL = "http://localhost:8000"; 
 
-// Récupérer les éléments du DOM
+// Récupérer les éléments du DOM nécessaires
 const form = document.getElementById("form");
 const listDiv = document.getElementById("list");
 const emptyDiv = document.getElementById("empty");
